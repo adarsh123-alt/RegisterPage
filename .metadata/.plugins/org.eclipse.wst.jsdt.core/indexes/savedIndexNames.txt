@@ -1,0 +1,9 @@
+INDEX VERSION 1.4+C:\Users\Adars\OneDrive\Desktop\codejava\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3795007387.index
+1885544758.index
+3269610720.index
+1320009650.index
+1694827064.index
+3472693361.index
+1546687477.index
+1215376443.index

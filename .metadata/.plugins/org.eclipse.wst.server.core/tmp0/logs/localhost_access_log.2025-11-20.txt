@@ -1,0 +1,14 @@
+127.0.0.1 - - [20/Nov/2025:09:55:21 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:09:55:22 +0530] "GET /weathercopy/index.jsp HTTP/1.1" 200 231
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:09:55:22 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:09:56:57 +0530] "POST /weathercopy/MyServlet HTTP/1.1" 200 -
+127.0.0.1 - - [20/Nov/2025:12:42:24 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:42:25 +0530] "GET /weathercopy/index.jsp HTTP/1.1" 200 231
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:42:25 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:42:30 +0530] "POST /weathercopy/MyServlet HTTP/1.1" 500 2716
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:42:52 +0530] "POST /weathercopy/MyServlet HTTP/1.1" 500 2716
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:42:50 +0530] "GET /weathercopy/index.jsp HTTP/1.1" 200 233
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:42:58 +0530] "POST /weathercopy/MyServlet HTTP/1.1" 500 2716
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:43:00 +0530] "GET /weathercopy/index.jsp HTTP/1.1" 200 233
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:43:01 +0530] "GET /weathercopy/index.jsp HTTP/1.1" 200 233
+0:0:0:0:0:0:0:1 - - [20/Nov/2025:12:43:06 +0530] "POST /weathercopy/MyServlet HTTP/1.1" 500 2716

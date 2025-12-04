@@ -1,0 +1,9 @@
+INDEX VERSION 1.134
+C:\Users\Adars\OneDrive\Desktop\codejava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1122906812.index
+\weathercopy\src\main\java
+C:\Users\Adars\OneDrive\Desktop\codejava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2920407510.index
+\myapp\src\main\java
+C:\Users\Adars\OneDrive\Desktop\codejava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1008646929.index
+\weatherApp\src\main\java
+C:\Users\Adars\OneDrive\Desktop\codejava\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4163223671.index
+\registerPage\src\main\java

@@ -1,0 +1,90 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Welcome Page</title>
+<link rel="stylesheet" type="text/css" href="index.css">
+
+<style>
+    body{
+        margin:0;
+        background:url('img.jpeg') no-repeat center center/cover;
+        background-attachment:fixed;
+        font-family:Arial, sans-serif;
+    }
+
+    .container{
+        text-align:center;
+        padding:80px 40px;
+        background:rgba(255,255,255,0.95);
+        width:40%;
+        margin:70px auto;
+        border:1px solid #4a90e2;
+        border-radius:15px;
+        box-shadow:0 0 20px rgba(0,0,0,0.3);
+    }
+
+    .btn{
+        display:inline-block;
+        padding:12px 25px;
+        margin:10px;
+        background:#4a90e2;
+        color:white;
+        text-decoration:none;
+        border-radius:8px;
+        font-size:16px;
+        transition:0.3s ease;
+    }
+
+    .btn:hover{
+        background:#2563eb;
+    }
+
+    /* Logout Button */
+    .logout-btn{
+        background:#e63946;
+    }
+
+    .logout-btn:hover{
+        background:#b42833;
+    }
+
+    footer{
+        text-align:center;
+        padding:12px;
+        background:#ddd;
+        font-size:14px;
+        position:fixed;
+        bottom:0;
+        width:100%;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <header style="font-size:32px; font-weight:bold; padding-bottom:20px;">
+        Welcome to Registration Portal
+    </header>
+
+    <h3>Hello User! You are successfully logged in.</h3>
+    <p>Use the navigation below to continue:</p>
+
+    <a href="register.jsp" class="btn">Register</a>
+    <a href="contact.jsp" class="btn">Contact</a>
+    <a href="profile.jsp" class="btn">Profile</a>
+
+    <!-- LOGOUT BUTTON -->
+    <br><br>
+    <a href="logout.jsp" class="btn logout-btn">Logout</a>
+</div>
+
+<footer>
+    © 2025 Registration Project | All Rights Reserved
+</footer>
+
+</body>
+</html>

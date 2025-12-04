@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome | Registration Project</title>
+  <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body style="margin:0; background:url('img.jpeg') no-repeat center center/cover; background-attachment:fixed;">
+<div class="container" style="text-align:center; padding:120px 60px; background:rgba(255,255,255,0.95); width:40%; margin:auto; border:1px solid #4a90e2; border-radius:12px;">
+    <header style="font-size:32px; font-weight:bold; padding:20px; color:#333;">
+        Welcome to Registration Portal
+    </header>
+    <div class="container" style="text-align:center;">
+        <h2>Your OneStop Registration System</h2>
+        <p>Please use the navigation below to explore the portal.</p>
+
+        <a href="register.jsp" class="btn">Register Now</a>
+        <a href="login.jsp" class="btn">Login Now</a>
+        <a href="contact.jsp" class="btn">Contact Now</a>
+    </div>
+</div>
+<footer style="text-align:center; padding:15px; background:#ddd; font-size:14px;">
+        © 2025 Registration Project | All Rights Reserved
+</footer>
+</body>
+</html>

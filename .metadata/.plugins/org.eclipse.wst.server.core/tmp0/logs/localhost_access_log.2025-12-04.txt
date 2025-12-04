@@ -1,0 +1,7 @@
+127.0.0.1 - - [04/Dec/2025:20:58:16 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [04/Dec/2025:20:58:17 +0530] "GET /registerPage/ HTTP/1.1" 200 1187
+0:0:0:0:0:0:0:1 - - [04/Dec/2025:20:58:17 +0530] "GET /registerPage/index.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [04/Dec/2025:20:58:17 +0530] "GET /registerPage/img.jpeg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [04/Dec/2025:20:58:17 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [04/Dec/2025:20:58:19 +0530] "GET /registerPage/register.jsp HTTP/1.1" 200 669
+0:0:0:0:0:0:0:1 - - [04/Dec/2025:20:58:21 +0530] "GET /registerPage/style.css HTTP/1.1" 304 -
